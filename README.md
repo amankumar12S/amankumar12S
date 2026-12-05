@@ -26,7 +26,7 @@ Co-founder of **[Evineura](https://evineura.github.io)**, a student-led research
 | Optimizing Deep Learning for Brain Tumor Classification | IEEE GCON 2026 | [Paper](https://doi.org/10.1109/GCON69192.2026.11649062) · [Code](https://github.com/HaloMind-Research/Optimizing-Deep-Learning-for-Brain-Tumor-Classification) |
 | Interpretable Solar Panel Defect Detection via Fuzzy Rule Extraction | ICVGIP 2026 | [Code](https://github.com/Latchan-Ch/Interpretable-Solar-Defect-Detection) |
 
-Full list on [Google Scholar](https://scholar.google.com/citations?user=nBbi_8wAAAAJ).
+[Google Scholar](https://scholar.google.com/citations?user=nBbi_8wAAAAJ).
 
 ## Tools
 
